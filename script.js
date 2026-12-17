@@ -1,6 +1,3 @@
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
 const game = document.querySelector('#game');
 const chapter = document.querySelector('#chapter');
 const snow = document.querySelector('#snow');
