@@ -1,6 +1,3 @@
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
 :root{color-scheme:dark;--night:#10142f;--cream:#fff0ce;--pink:#ff6c85;--gold:#ffd271;--mint:#98e5cc;--pixel:'Press Start 2P','Courier New',monospace}
 *{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#11101c}body{min-height:100svh;color:var(--cream);font-family:var(--pixel);font-size:10px;line-height:1.8;overflow:hidden}button,input{font:inherit}button{color:inherit}
 .game{position:relative;isolation:isolate;width:min(100%,560px);height:100svh;min-height:650px;margin:auto;overflow:hidden;background:linear-gradient(180deg,#172044 0%,#1e3860 48%,#28466a 73%,#e6efff 73.2%,#d9e8ff 100%);box-shadow:0 0 0 1px #393049,0 0 70px #050713;image-rendering:pixelated}
@@ -39,3 +36,4 @@ Failed to create stream fd: Operation not permitted
 .tree-light:nth-child(4){left:11px;top:120px}
 .tree-light:nth-child(5){left:48px;top:120px}
 .tree-light:nth-child(6){left:85px;top:120px}
+@media(max-width:600px){.game{width:100%;height:100dvh;min-height:0}.intro-button{bottom:14%}.sound-hint{bottom:6.5%}.footer-note{bottom:max(8px,env(safe-area-inset-bottom));font-size:10px}}
