@@ -1,6 +1,3 @@
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
 # Una noche especial — Mauri y Vale
 
 Una pequeña aventura navideña en pixel art. Está hecha con HTML, CSS y JavaScript puro: no necesita instalar paquetes, levantar un servidor ni descargar imágenes.
